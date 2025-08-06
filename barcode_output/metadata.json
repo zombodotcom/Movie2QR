@@ -1,0 +1,51 @@
+{
+  "format": "custom",
+  "video": "firstmovie.mp4",
+  "size": 679041,
+  "chunk_size": 100000,
+  "num_chunks": 7,
+  "chunks": [
+    {
+      "index": 0,
+      "path": "barcode_output\\chunks\\chunk_0000.bin",
+      "size": 100000,
+      "total": 7
+    },
+    {
+      "index": 1,
+      "path": "barcode_output\\chunks\\chunk_0001.bin",
+      "size": 100000,
+      "total": 7
+    },
+    {
+      "index": 2,
+      "path": "barcode_output\\chunks\\chunk_0002.bin",
+      "size": 100000,
+      "total": 7
+    },
+    {
+      "index": 3,
+      "path": "barcode_output\\chunks\\chunk_0003.bin",
+      "size": 100000,
+      "total": 7
+    },
+    {
+      "index": 4,
+      "path": "barcode_output\\chunks\\chunk_0004.bin",
+      "size": 100000,
+      "total": 7
+    },
+    {
+      "index": 5,
+      "path": "barcode_output\\chunks\\chunk_0005.bin",
+      "size": 100000,
+      "total": 7
+    },
+    {
+      "index": 6,
+      "path": "barcode_output\\chunks\\chunk_0006.bin",
+      "size": 79041,
+      "total": 7
+    }
+  ]
+}
